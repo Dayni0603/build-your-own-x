@@ -1,0 +1,84 @@
+{
+  "CustomerAccounts": [
+    {
+      "AccountId": "134200027783",
+      "BranchId": "1586"
+    },
+    {
+      "AccountId": "148300020299",
+      "BranchId": "1483"
+    },
+    {
+      "AccountId": "114300030468",
+      "BranchId": "0846"
+    },
+    {
+      "AccountId": "083000022473",
+      "BranchId": "0874"
+    },
+    {
+      "AccountId": "088100031002",
+      "BranchId": "0881"
+    },
+    {
+      "AccountId": "091200031068",
+      "BranchId": "0912"
+    },
+    {
+      "AccountId": "190200002083",
+      "BranchId": "1783"
+    },
+    {
+      "AccountId": "190200002083",
+      "BranchId": "1783"
+    },
+    {
+      "AccountId": "190200001728",
+      "BranchId": "1783"
+    },
+    {
+      "AccountId": "190200001749",
+      "BranchId": "1783"
+    },
+    {
+      "AccountId": "190200001749",
+      "BranchId": "1783"
+    },
+    {
+      "AccountId": "190200001982",
+      "BranchId": "1783"
+    },
+    {
+      "AccountId": "190200002012",
+      "BranchId": "1783"
+    },
+    {
+      "AccountId": "170200016079",
+      "BranchId": "1702"
+    },
+    {
+      "AccountId": "161600026171",
+      "BranchId": "1616"
+    },
+    {
+      "AccountId": "161600026171",
+      "BranchId": "1616"
+    },
+    {
+      "AccountId": "161600025948",
+      "BranchId": "1616"
+    },
+    {
+      "AccountId": "161600026733",
+      "BranchId": "1616"
+    },
+    {
+      "AccountId": "162400034420",
+      "BranchId": "1624"
+    },
+    {
+      "AccountId": "162400034336",
+      "BranchId": "1624"
+    }
+  ]
+}
